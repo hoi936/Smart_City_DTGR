@@ -1,0 +1,21 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "16.18.3"
+    },
+    "ha_tang_do_thi": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "dd9254fced138b18482fe392f237b0456ac650a2",
+            "branch": "version-16"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    }
+}

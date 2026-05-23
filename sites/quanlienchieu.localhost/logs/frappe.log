@@ -1,0 +1,196 @@
+2026-05-22 14:55:44,701 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando-dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 14:55:48,460 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando-dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 14:56:08,691 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando-dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 14:56:51,405 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando-dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 15:00:53,278 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando_dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 15:06:25,737 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando_dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 15:07:07,327 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando_dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 15:07:23,655 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando_dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 15:07:37,485 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando_dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 15:07:53,462 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando_dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 15:18:17,468 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando_dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 15:18:21,654 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'name': 'bando_dancu', 'cmd': 'frappe.desk.desk_page.getpage'}
+2026-05-22 16:10:06,773 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:10:07,121 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:10:11,423 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:10:11,486 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:10:13,402 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:10:13,747 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:11:58,921 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:11:59,282 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:12:39,971 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'doctype': 'Page', 'fields': '["`tabPage`.`name`","`tabPage`.`owner`","`tabPage`.`creation`","`tabPage`.`modified`","`tabPage`.`modified_by`","`tabPage`.`_user_tags`","`tabPage`.`_comments`","`tabPage`.`_assign`","`tabPage`.`_liked_by`","`tabPage`.`docstatus`","`tabPage`.`idx`","`tabPage`.`page_name`","`tabPage`.`title`","`tabPage`.`icon`"]', 'filters': '[]', 'order_by': '`tabPage`.`creation` desc', 'start': '0', 'page_length': '20', 'view': 'List', 'group_by': '', 'with_comment_count': '1', 'cmd': 'frappe.desk.reportview.get'}
+2026-05-22 16:13:00,238 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:13:00,587 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:15:59,347 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:15:59,380 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:16:00,391 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'logout'}
+2026-05-22 16:16:00,839 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:16:01,180 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:16:01,432 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'logout'}
+2026-05-22 16:16:01,880 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:16:02,226 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:16:02,489 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'logout'}
+2026-05-22 16:16:02,930 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:16:03,283 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:16:03,847 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'logout'}
+2026-05-22 16:16:04,349 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:16:04,434 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:16:05,274 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'logout'}
+2026-05-22 16:16:05,691 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:16:06,041 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:16:12,674 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:16:13,004 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:16:22,480 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'logout'}
+2026-05-22 16:16:23,080 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_user_info'}
+2026-05-22 16:16:23,186 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'smart_city_app.smart_city_app.api.get_assets'}
+2026-05-22 16:17:40,273 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'doctype': 'Page', 'fields': '["`tabPage`.`name`","`tabPage`.`owner`","`tabPage`.`creation`","`tabPage`.`modified`","`tabPage`.`modified_by`","`tabPage`.`_user_tags`","`tabPage`.`_comments`","`tabPage`.`_assign`","`tabPage`.`_liked_by`","`tabPage`.`docstatus`","`tabPage`.`idx`","`tabPage`.`page_name`","`tabPage`.`title`","`tabPage`.`icon`"]', 'filters': '[]', 'order_by': '`tabPage`.`creation` desc', 'start': '0', 'page_length': '20', 'view': 'List', 'group_by': '', 'with_comment_count': '1', 'cmd': 'frappe.desk.reportview.get'}
+2026-05-22 16:20:08,147 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'web_logout'}
+2026-05-22 16:20:11,018 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'web_logout'}
+2026-05-22 16:20:14,179 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'web_logout'}
+2026-05-22 16:20:48,517 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'web_logout'}
+2026-05-22 16:22:40,615 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'doctype': 'Page', 'fields': '["`tabPage`.`name`","`tabPage`.`owner`","`tabPage`.`creation`","`tabPage`.`modified`","`tabPage`.`modified_by`","`tabPage`.`_user_tags`","`tabPage`.`_comments`","`tabPage`.`_assign`","`tabPage`.`_liked_by`","`tabPage`.`docstatus`","`tabPage`.`idx`","`tabPage`.`page_name`","`tabPage`.`title`","`tabPage`.`icon`"]', 'filters': '[]', 'order_by': '`tabPage`.`creation` desc', 'start': '0', 'page_length': '20', 'view': 'List', 'group_by': '', 'with_comment_count': '1', 'cmd': 'frappe.desk.reportview.get'}
+2026-05-22 16:34:26,621 ERROR frappe Error while inserting deferred Error Log record: value too long for type character varying(140)
+
+Site: quanlienchieu.localhost
+Form Dict: {}
+2026-05-23 08:34:52,765 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'ha_tang_do_thi.api.get_households'}
+2026-05-23 08:34:53,117 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'ha_tang_do_thi.api.get_households'}
+2026-05-23 08:34:54,880 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'cmd': 'ha_tang_do_thi.api.get_households'}
+2026-05-23 08:44:28,503 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'kythuat@smartcity.com', 'password': '********', 'first_name': 'kythuat1@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 08:44:33,361 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'kythuat@smartcity.com', 'password': '********', 'first_name': 'kythuat1@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 08:46:23,053 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'kythuat@smartcity.com', 'password': '********', 'first_name': 'kythuat@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 08:46:33,126 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'kythuat@smartcity.com', 'password': '********', 'first_name': 'kythuat@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 08:52:17,928 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'kythuat@smartcity.com', 'password': '********', 'first_name': 'kythuat@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 08:52:33,235 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'kythuat@smartcity.com', 'password': '********', 'first_name': 'kythuat@smartcity.com', 'role': 'Smart City Manager', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 08:53:54,847 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'phandinhhoi2709@gmail.com', 'password': '********', 'first_name': 'admin@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 08:54:02,075 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'phandinhhoi2709@gmail.com', 'password': '********', 'first_name': 'admin@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 09:08:47,579 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'phandinhhoi2709@gmail.com', 'password': '********', 'first_name': 'admin@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}
+2026-05-23 09:08:53,887 ERROR frappe New Exception collected in error log
+Site: quanlienchieu.localhost
+Form Dict: {'email': 'phandinhhoi2709@gmail.com', 'password': '********', 'first_name': 'admin@smartcity.com', 'role': 'Smart City Technician', 'cmd': 'ha_tang_do_thi.api.register_pending_user'}

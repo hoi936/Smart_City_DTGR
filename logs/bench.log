@@ -1,0 +1,126 @@
+2026-05-22 12:53:45,311 DEBUG cd v16-smart-city && uv venv env --seed --python python3.14
+2026-05-22 12:53:46,640 LOG Getting frappe
+2026-05-22 12:53:46,640 DEBUG cd v16-smart-city/apps && git clone https://github.com/frappe/frappe.git --branch version-16 --depth 1 --origin upstream
+2026-05-22 12:53:49,378 LOG Installing frappe
+2026-05-22 12:53:49,380 DEBUG cd /home/user/v16-smart-city && uv pip install --quiet --upgrade -e /home/user/v16-smart-city/apps/frappe  --python /home/user/v16-smart-city/env/bin/python
+2026-05-22 12:53:51,340 DEBUG cd /home/user/v16-smart-city/apps/frappe && yarn install --check-files
+2026-05-22 12:53:59,105 DEBUG cd v16-smart-city && bench build
+2026-05-22 12:53:59,184 INFO /home/user/.local/bin/bench build
+2026-05-22 12:54:09,009 LOG setting up backups
+2026-05-22 12:54:09,026 LOG backups were set up
+2026-05-22 12:54:09,026 INFO Bench v16-smart-city initialized
+2026-05-22 12:57:53,802 INFO /home/user/.local/bin/bench new-site smartcityv16.local
+2026-05-22 13:11:33,818 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres
+2026-05-22 13:12:04,381 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres
+2026-05-22 13:12:49,636 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres
+2026-05-22 13:14:59,055 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres
+2026-05-22 13:18:13,247 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres
+2026-05-22 13:18:23,684 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres
+2026-05-22 13:19:36,847 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres --force
+2026-05-22 13:20:38,752 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres
+2026-05-22 13:20:44,199 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres --force
+2026-05-22 13:21:15,307 INFO /home/user/.local/bin/bench delete-site quanlienchieu.localhost
+2026-05-22 13:21:23,392 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres
+2026-05-22 13:21:46,987 INFO /home/user/.local/bin/bench delete-site quanlienchieu.localhost
+2026-05-22 13:21:53,714 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres --force
+2026-05-22 13:23:36,071 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres --force
+2026-05-22 13:24:06,064 INFO /home/user/.local/bin/bench new-site quanlienchieu.localhost --db-type postgres --db-root-username postgres --force
+2026-05-22 13:27:32,957 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost enable-scheduler
+2026-05-22 13:27:51,193 INFO /home/user/.local/bin/bench set-config -g developer_mode 1
+2026-05-22 13:27:56,833 INFO /home/user/.local/bin/bench clear-cache
+2026-05-22 13:28:08,040 INFO /home/user/.local/bin/bench clear-cache --site quanlienchieu.localhost
+2026-05-22 13:28:21,660 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 13:28:46,901 INFO /home/user/.local/bin/bench new-app ha_tang_do_thi
+2026-05-22 13:28:46,910 LOG creating new app ha_tang_do_thi
+2026-05-22 13:30:27,086 LOG Installing ha_tang_do_thi
+2026-05-22 13:30:27,087 DEBUG cd /home/user/v16-smart-city && uv pip install --quiet --upgrade -e /home/user/v16-smart-city/apps/ha_tang_do_thi  --python /home/user/v16-smart-city/env/bin/python
+2026-05-22 13:30:27,733 DEBUG bench build --app ha_tang_do_thi
+2026-05-22 13:30:27,814 INFO /home/user/.local/bin/bench build --app ha_tang_do_thi
+2026-05-22 13:30:42,690 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost install-app ha_tang_do_thi
+2026-05-22 13:31:14,854 INFO /home/user/.local/bin/bench start
+2026-05-22 13:32:29,669 INFO /home/user/.local/bin/bench start
+2026-05-22 13:32:29,912 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-22 13:32:29,922 INFO /home/user/.local/bin/bench schedule
+2026-05-22 13:32:29,923 INFO /home/user/.local/bin/bench watch
+2026-05-22 13:32:29,925 INFO /home/user/.local/bin/bench worker
+2026-05-22 13:34:54,699 INFO /home/user/.local/bin/bench start
+2026-05-22 13:34:54,944 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-22 13:34:54,946 INFO /home/user/.local/bin/bench watch
+2026-05-22 13:34:54,950 INFO /home/user/.local/bin/bench schedule
+2026-05-22 13:34:54,954 INFO /home/user/.local/bin/bench worker
+2026-05-22 14:21:53,437 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.setup_residential.execute
+2026-05-22 14:23:31,535 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.setup_residential.execute
+2026-05-22 14:44:35,642 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.setup_page.execute
+2026-05-22 14:48:14,297 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 14:48:15,214 INFO /home/user/.local/bin/bench build
+2026-05-22 14:49:31,052 INFO /home/user/.local/bin/bench start
+2026-05-22 14:51:58,453 INFO /home/user/.local/bin/bench start
+2026-05-22 14:51:58,685 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-22 14:51:58,690 INFO /home/user/.local/bin/bench watch
+2026-05-22 14:51:58,691 INFO /home/user/.local/bin/bench worker
+2026-05-22 14:51:58,692 INFO /home/user/.local/bin/bench schedule
+2026-05-22 14:52:25,333 INFO /home/user/.local/bin/bench schedule
+2026-05-22 14:52:34,068 INFO /home/user/.local/bin/bench --site all enable-scheduler
+2026-05-22 14:52:41,168 INFO /home/user/.local/bin/bench schedule
+2026-05-22 14:53:40,314 INFO /home/user/.local/bin/bench start
+2026-05-22 14:53:40,551 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-22 14:53:40,566 INFO /home/user/.local/bin/bench worker
+2026-05-22 14:53:40,568 INFO /home/user/.local/bin/bench watch
+2026-05-22 14:55:05,938 INFO /home/user/.local/bin/bench start
+2026-05-22 14:55:06,172 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-22 14:55:06,179 INFO /home/user/.local/bin/bench worker
+2026-05-22 14:55:06,183 INFO /home/user/.local/bin/bench watch
+2026-05-22 14:57:46,250 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute frappe.db.get_list(Page)
+2026-05-22 14:58:27,384 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.fix_page_name.execute
+2026-05-22 14:59:58,355 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 15:14:03,270 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.fix_page_name.execute
+2026-05-22 15:16:56,187 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute frappe.db.exists('DocType', 'Don Vi Hanh Chinh')
+2026-05-22 16:08:42,191 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost migrate
+2026-05-22 16:08:58,356 INFO /home/user/.local/bin/bench start
+2026-05-22 16:08:58,633 INFO /home/user/.local/bin/bench watch
+2026-05-22 16:08:58,635 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-22 16:08:58,638 INFO /home/user/.local/bin/bench worker
+2026-05-22 16:09:18,080 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost migrate
+2026-05-22 16:09:35,470 INFO /home/user/.local/bin/bench build
+2026-05-22 16:12:18,591 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.seed_wards.run
+2026-05-22 16:12:20,175 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.seed_smart_city.run
+2026-05-22 16:18:33,132 INFO /home/user/.local/bin/bench build
+2026-05-22 16:22:24,188 INFO /home/user/.local/bin/bench build
+2026-05-22 16:34:24,317 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost migrate
+2026-05-22 16:34:48,933 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost migrate
+2026-05-22 16:38:42,728 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.seed_sontra.run
+2026-05-22 16:40:49,644 INFO /home/user/.local/bin/bench clear-cache
+2026-05-22 16:40:59,799 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 16:41:01,299 INFO /home/user/.local/bin/bench build
+2026-05-22 16:45:46,291 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost execute ha_tang_do_thi.api.get_area_hierarchy
+2026-05-22 16:48:12,716 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 16:48:13,604 INFO /home/user/.local/bin/bench build
+2026-05-22 16:51:24,718 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 16:53:57,980 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 17:01:37,759 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost mariadb -e SELECT name, district, ward, group_name FROM \	abSmart City Household\ LIMIT 5;
+2026-05-22 17:03:21,372 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 17:10:44,831 INFO /home/user/.local/bin/bench clear-cache
+2026-05-22 17:10:54,659 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 17:20:06,794 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 17:23:03,665 INFO /home/user/.local/bin/bench --site quanlienchieu.localhost clear-cache
+2026-05-22 17:24:36,388 INFO /home/user/.local/bin/bench start
+2026-05-22 21:21:54,997 INFO /home/user/.local/bin/bench start
+2026-05-22 21:21:55,620 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-22 21:21:55,623 INFO /home/user/.local/bin/bench worker
+2026-05-22 21:21:55,629 INFO /home/user/.local/bin/bench watch
+2026-05-22 21:37:49,180 INFO /home/user/.local/bin/bench start
+2026-05-22 21:37:49,917 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-22 21:37:49,926 INFO /home/user/.local/bin/bench watch
+2026-05-22 21:37:49,927 INFO /home/user/.local/bin/bench worker
+2026-05-23 03:53:54,923 INFO /home/user/.local/bin/bench start
+2026-05-23 03:53:55,759 INFO /home/user/.local/bin/bench watch
+2026-05-23 03:53:55,761 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-23 03:53:55,765 INFO /home/user/.local/bin/bench worker
+2026-05-23 08:19:28,458 INFO /home/user/.local/bin/bench start
+2026-05-23 08:19:28,715 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-23 08:19:28,718 INFO /home/user/.local/bin/bench watch
+2026-05-23 08:19:28,719 INFO /home/user/.local/bin/bench worker
+2026-05-23 09:09:47,102 INFO /home/user/.local/bin/bench start
+2026-05-23 09:09:47,531 INFO /home/user/.local/bin/bench worker
+2026-05-23 09:09:47,539 INFO /home/user/.local/bin/bench serve --port 8000
+2026-05-23 09:09:47,544 INFO /home/user/.local/bin/bench watch

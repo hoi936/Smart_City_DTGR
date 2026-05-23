@@ -1,0 +1,16 @@
+{
+  "name": "v16-smart-city",
+  "version": "1.0.0",
+  "description": "",
+  "main": "test_map.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "jsdom": "^29.1.1"
+  }
+}
